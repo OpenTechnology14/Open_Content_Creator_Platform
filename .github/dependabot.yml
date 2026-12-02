@@ -1,0 +1,107 @@
+# Weekly dependency PRs; security fixes are enabled in repository settings.
+version: 2
+updates:
+  - package-ecosystem: npm
+    schedule:
+      interval: weekly
+      day: monday
+      time: 09:00
+      timezone: America/New_York
+    open-pull-requests-limit: 5
+    directories:
+      - /apps/creator-extend
+      - /apps/extend
+      - /apps/stream-extend
+      - /modules/automation-control/stream_autopilot/minecraft
+      - /modules/broadcast-graphics/nodecg/bundles/hcp-alerts
+      - /modules/broadcast-graphics/nodecg/bundles/hcp-starter
+    groups:
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
+  - package-ecosystem: cargo
+    schedule:
+      interval: weekly
+      day: monday
+      time: 09:00
+      timezone: America/New_York
+    open-pull-requests-limit: 5
+    directories:
+      - /apps/creator-extend/src-tauri
+      - /apps/extend/src-tauri
+      - /apps/shared/command-error
+      - /apps/shared/local-settings
+      - /apps/shared/recording-library
+      - /apps/shared/relay-client
+      - /apps/shared/setup-engine
+      - /apps/shared/setup-wizard
+      - /apps/shared/social-manager
+      - /apps/stream-extend/src-tauri
+    groups:
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
+  - package-ecosystem: docker
+    schedule:
+      interval: weekly
+      day: monday
+      time: 09:00
+      timezone: America/New_York
+    open-pull-requests-limit: 5
+    directories:
+      - /cloud/relay-api
+      - /modules/backend-api/fastapi
+      - /modules/observability/source-health-exporter
+      - /modules/storage-data/minio
+    groups:
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
+  - package-ecosystem: pip
+    schedule:
+      interval: weekly
+      day: monday
+      time: 09:00
+      timezone: America/New_York
+    open-pull-requests-limit: 5
+    directories:
+      - /cloud/relay-api
+      - /configs/local
+      - /modules/ai-agents/local-llm
+      - /modules/ai-agents/stream_host
+      - /modules/asset-pipeline
+      - /modules/audio-production/stream_speech
+      - /modules/audio-production/tts
+      - /modules/automation-control/show_planner
+      - /modules/automation-control/stream_autopilot
+      - /modules/automation-control/stream_director
+      - /modules/backend-api/fastapi
+      - /modules/character-avatar/stream_avatar
+      - /modules/content-creation/stream_shorts
+      - /modules/marketing-crosswalk
+      - /modules/model-registry
+      - /modules/observability/source-health-exporter
+      - /modules/social-management
+      - /modules/sports-analytics
+      - /scripts/setup
+    groups:
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
+  - package-ecosystem: github-actions
+    schedule:
+      interval: weekly
+      day: monday
+      time: 09:00
+      timezone: America/New_York
+    open-pull-requests-limit: 5
+    directory: /
+    groups:
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
